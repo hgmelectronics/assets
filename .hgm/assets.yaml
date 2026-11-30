@@ -57922,11 +57922,14 @@
     'softwareVersion': '88390f0'
     'tags': []
   'CS3-10419':
-    'model': 'sport'
-    'paramDefVersion': '88390f0'
+    'model': 'pro'
+    'paramDefVersion': 'a6e5367'
     'product': 'cs3'
-    'softwareVersion': '88390f0'
-    'tags': []
+    'softwareVersion': 'a6e5367'
+    'tags':
+      - 'AE80'
+      - 'VDJ'
+      - 'DPF'
   'CS3-10420':
     'model': 'sport'
     'paramDefVersion': '88390f0'
