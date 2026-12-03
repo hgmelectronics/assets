@@ -58982,10 +58982,7 @@
     'paramDefVersion': 'a6e5367'
     'product': 'cs3'
     'softwareVersion': 'a6e5367'
-    'tags':
-      - 'AE80'
-      - 'VDJ'
-      - 'NON-DPF'
+    'tags': []
   'CS3-10594':
     'model': 'pro'
     'paramDefVersion': '73d0f83'
