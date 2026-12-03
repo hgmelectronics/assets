@@ -58970,16 +58970,22 @@
     'tags': []
   'CS3-10592':
     'model': 'pro'
-    'paramDefVersion': '73d0f83'
+    'paramDefVersion': 'a6e5367'
     'product': 'cs3'
-    'softwareVersion': '73d0f83'
-    'tags': []
+    'softwareVersion': 'a6e5367'
+    'tags':
+      - 'AE80'
+      - 'VDJ'
+      - 'NON-DPF'
   'CS3-10593':
     'model': 'pro'
     'paramDefVersion': 'a6e5367'
     'product': 'cs3'
     'softwareVersion': 'a6e5367'
-    'tags': []
+    'tags':
+      - 'AE80'
+      - 'VDJ'
+      - 'NON-DPF'
   'CS3-10594':
     'model': 'pro'
     'paramDefVersion': '73d0f83'
