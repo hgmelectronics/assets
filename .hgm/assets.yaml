@@ -39874,9 +39874,9 @@
     'tags': []
   'CS3-06566':
     'model': 'sport'
-    'paramDefVersion': '4375440'
+    'paramDefVersion': '6349a66'
     'product': 'cs3'
-    'softwareVersion': '4375440'
+    'softwareVersion': '6349a66'
     'tags': []
   'CS3-06567':
     'model': 'sport'
@@ -56583,9 +56583,9 @@
     'tags': []
   'CS3-10200':
     'model': 'sport'
-    'paramDefVersion': '88390f0'
+    'paramDefVersion': '6349a66'
     'product': 'cs3'
-    'softwareVersion': '88390f0'
+    'softwareVersion': '6349a66'
     'tags': []
   'CS3-10201':
     'model': 'sport'
@@ -57904,8 +57904,8 @@
     'softwareVersion': 'a6e5367'
     'tags':
       - 'AE80'
-      - 'VDJ'
       - 'NON-DPF'
+      - 'VDJ'
   'CS3-10416':
     'model': 'sport'
     'paramDefVersion': '88390f0'
@@ -57925,8 +57925,8 @@
     'softwareVersion': 'a6e5367'
     'tags':
       - 'AE80'
-      - 'VDJ'
       - 'DPF'
+      - 'VDJ'
   'CS3-10419':
     'model': 'pro'
     'paramDefVersion': 'a6e5367'
@@ -57934,8 +57934,8 @@
     'softwareVersion': 'a6e5367'
     'tags':
       - 'AE80'
-      - 'VDJ'
       - 'DPF'
+      - 'VDJ'
   'CS3-10420':
     'model': 'sport'
     'paramDefVersion': '88390f0'
@@ -58975,8 +58975,8 @@
     'softwareVersion': 'a6e5367'
     'tags':
       - 'AE80'
-      - 'VDJ'
       - 'NON-DPF'
+      - 'VDJ'
   'CS3-10593':
     'model': 'pro'
     'paramDefVersion': 'a6e5367'
