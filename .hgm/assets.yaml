@@ -40892,9 +40892,9 @@
     'tags': []
   'CS3-06729':
     'model': 'pro'
-    'paramDefVersion': '0c50ef2'
+    'paramDefVersion': 'a6e5367'
     'product': 'cs3'
-    'softwareVersion': '0c50ef2'
+    'softwareVersion': 'a6e5367'
     'tags':
       - 'AE80'
       - 'CustomerDevelopment'
